@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!114 &-7387689907913428152
+--- !u!114 &-7734122340985400147
 MonoBehaviour:
   m_ObjectHideFlags: 11
   m_CorrespondingSourceObject: {fileID: 0}
@@ -20,7 +20,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: AuraAguita
+  m_Name: auradeagua la final verdadera
   m_Shader: {fileID: -6465566751694194690, guid: 4ebc31a57903a14419b80664468be05d, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
@@ -37,6 +37,14 @@ Material:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
+    - _TexturaFormaCorte:
+        m_Texture: {fileID: 2800000, guid: 738170bb8ce93754085c0130bd856d13, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Textura_Agua_que_he_hecho_yo_super_epica:
+        m_Texture: {fileID: 2800000, guid: 6fd86268f02c4ad44b7df7da84cc0e95, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -51,8 +59,22 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _AlturaAuraAgueante: 0.45
+    - _CantidadOndas: 5
+    - _DistortRotation: 1.5708
+    - _DurezaBorde: 2
+    - _EquilibrioOndas: 0.39
+    - _FuerzaOndas: 0.15
+    - _GrosorBorde: 2
+    - _GrosorCorte: 0.15
     - _QueueControl: 0
     - _QueueOffset: 0
-    m_Colors: []
+    - _Velocidad: -0.3
+    m_Colors:
+    - _ColorAguita: {r: 0.2877358, g: 0.6381699, b: 1, a: 0.04705882}
+    - _ColorEspuma: {r: 1.8766669, g: 2.1313937, b: 2.670157, a: 1}
+    - _GlowColor: {r: 0, g: 3.9999995, b: 1.2975901, a: 1}
+    - _Offset: {r: 0, g: 0, b: 0, a: 0}
+    - _Tiling: {r: 1, g: 1, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
