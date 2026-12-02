@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_Mar_Viviente_02
+  m_Shader: {fileID: -6465566751694194690, guid: 759619d74bfdd374db61866c90d1af8e, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: _Stripes_Count
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Amplitude: 0.05
+    - _Horizontal_Offset: 1.04
+    - _Line_Width: 0.16
+    - _Object_Opacity_Gradient_Control_01: -0.08
+    - _Object_Opacity_Gradient_Control_02: 1.16
+    - _Opacity_Gradient_Control_01: -0
+    - _Opacity_Gradient_Control_02: 0.06
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _Rotation: 0
+    - _Smoothness: 0.85
+    - _Softness: 0.15
+    - _Speed: 0.08
+    - _Stripes_Count: 1.58
+    - _Vertical_Gradient_Control_01: -4.11
+    - _Vertical_Gradient_Control_02: 3
+    - _Wave_Amplitude: 0.04
+    - _Wave_Frequency: 1.5
+    - _Wavelength: 0
+    - _Wavelength_1: 0.45
+    - _Waves_Opacity_Gradient_Control_01: 1.79
+    - _Waves_Opacity_Gradient_Control_02: -2.59
+    - _Waves_Opacity_Horizontal_Gradient_Control_01: 1.53
+    - _Waves_Opacity_Horizontal_Gradient_Control_02: -0.98
+    - _Waves_Opacity_Vertical_Gradient_Control_01: 0.09
+    - _Waves_Opacity_Vertical_Gradient_Control_02: 1.93
+    m_Colors:
+    - _Offset: {r: 0, g: 0, b: 0, a: 0}
+    - _Smooth_Wave_Tiling: {r: 1, g: 0.2, b: 0, a: 0}
+    - _Tiling: {r: 1, g: 1, b: 0, a: 0}
+    - _Vertical_Gradient_Color_01: {r: 0.4292453, g: 0.8856851, b: 1, a: 1}
+    - _Vertical_Gradient_Color_02: {r: 0.088109635, g: 0.23323128, b: 0.6226415, a: 1}
+    - _Waves_Color: {r: 0.4738341, g: 0.6961146, b: 0.8301887, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &4050632074425813976
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10
